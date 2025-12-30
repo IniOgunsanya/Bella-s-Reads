@@ -1,0 +1,218 @@
+/* adding custom fonts */
+@font-face {
+    font-family: bubblePop;
+    src: url(fonts/PurplemagicdemoSvg-x32mO.otf);
+}
+
+@font-face {
+    font-family: hugh;
+    src: url(fonts/Hugh_is_Life_Personal_Use.ttf);
+}
+
+@font-face {
+    font-family: beck;
+    src: url(fonts/Quebecks-rgX4L.ttf);
+}
+
+@font-face {
+    font-family: dream;
+    src: url(fonts/Dreambig-axvza.ttf);
+}
+
+@font-face {
+    font-family: moon;
+    src: url(fonts/MoonbrightDemo-1GGn2.ttf);
+}
+
+@font-face {
+    font-family: birth;
+    src: url(fonts/BirthdayPersonalUse-jEY9j.ttf)
+}
+
+body {
+    background-color: #f8f5ee;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: hugh, "Lucida", cursive;
+    color: #4b453f;
+    font-size: 100px;
+    text-align: center;
+    text-shadow: 0px 1px 4px #59266d;
+    letter-spacing: 2px;
+    font-weight: 200;
+}
+
+
+h2,
+label {
+    font-family: beck, "Lucida", cursive;
+    font-size: 35px;
+    font-weight: 200;
+    color: #3d3832;
+}
+
+h3 {
+    font-family: "Garamond", "Lucida", cursive;
+    font-size: 25px;
+    color: #3d3832;
+}
+
+ .welcome{
+    font-size: 18px;
+    color: #3d3832;
+    font-family: "Garamond", "Lucida", cursive;
+    text-align: center;
+}
+
+a, p {
+    font-size: 18px;
+    color: #3d3832;
+    font-family: "Garamond", "Lucida", cursive;
+}
+
+nav a {
+    font-family: dream;
+}
+
+blockquote {
+    font-family: "Garamond", "Lucida", cursive;
+    font-size: 15px;
+}
+
+button {
+    font-family: beck, "Lucida", cursive;
+    font-size: 25px;
+    font-weight: 200;
+    background-color: #a28372;
+    border-color: #a28372;
+    margin-left: 80px;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+a:hover {
+    animation: grow 0.3s forwards;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* if the link is hovered over, it should grow a bit
+    animation? */
+@keyframes grow {
+    from {
+        font-size: 22.5px;
+    }
+
+    to {
+        font-size: 25px;
+    }
+}
+
+#login {
+    position: absolute;
+    right: 0;
+}
+
+nav {
+    background-color: #a28372;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    word-spacing: 1rem;
+}
+
+nav a {
+    background-color: #a28372;
+    word-spacing: 1rem;}
+
+img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.img1 {
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+}
+
+#img1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.signin {
+    display: block;
+    width: 15rem;
+    height: 2rem;
+    margin-left: 5rem;
+}
+
+#login-form, #signup-form {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.slider {
+    width: 350px; 
+    margin: 0 auto; /* Center the slider */
+}
+.slider img {
+    width: 300px; 
+    height: 300px; 
+}
+
+.wrapper {
+    position:fixed;
+    width: 400px;
+    height: 440px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, .5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    /*display: grid;
+    justify-items: center;
+    align-items: center;}*/
+
+/*
+#login-error-msg-holder {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+#login-error-msg {
+    width: 23%;
+    text-align: center;
+    margin: 0;
+    padding: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #8a0000;
+    border: 1px solid #8a0000;
+    background-color: #e58f8f;
+    opacity: 0;
+}
+
+#error-msg-second-line {
+    display: block;
+} */

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styling.css" />
+    <title>Bella's Reads - Sign Up</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <nav>
+      <ul>
+        <a href="index.html">Home</a>
+        <a href="aboutMe.html">About</a>
+        <a href="bookSeries.html">Series</a>
+        <a href="purchaseLinks.html">Purchase</a>
+        <a href="signUp.html" id="login">Login/SignUp</a>
+      </ul>
+    </nav>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascripties.js"></script>
+  </head>
+  <main>
+    <body>
+      <h1>Sign Up</h1>
+      <form id="signup-form" action="signup.php" method="POST">
+        <label for="fName" class="signin">First Name:</label>
+        <input type="text" id="fName" class="signin" name="fName" required />
+        <p></p>
+
+        <label for="lName" class="signin">Last Name:</label>
+        <input type="text" id="lName" class="signin" name="lName" required />
+        <p></p>
+
+        <label for="username" class="signin">Username:</label>
+        <input
+          type="text"
+          id="username"
+          class="signin"
+          name="username"
+          minlength="5"
+          required
+        />
+        <p></p>
+
+        <label for="email" class="signin">Email: </label>
+        <input type="email" id="email" class="signin" name="email" required />
+        <p></p>
+
+        <label for="password" class="signin">Password: </label>
+        <input
+          type="password"
+          id="password"
+          class="signin"
+          name="password"
+          required
+        />
+        <p></p>
+
+        <button type="submit" name="register">Create Account</button>
+
+        <p>
+          Already have an account?
+          <a class="underline" href="login.html">Login</a>
+        </p>
+      </form>
+    </body>
+  </main>
+</html>

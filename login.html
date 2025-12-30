@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styling.css">
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Bella's Reads - Login</title>
+    <link rel="icon" href="images/apurpBook.png" type="image/png">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <nav>
+        <ul>
+            <a href="index.html">Home</a>
+            <a href="aboutMe.html">About</a>
+            <a href="bookSeries.html">Series</a>
+            <a href="purchaseLinks.html">Purchase</a>
+            <a href="signUp.html" id="login">Login/SignUp</a>
+        </ul>
+    </nav>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascripties.js"></script>
+</head>
+<main>
+
+    <body>
+        <script src="login.js"></script>
+        <div class="wrapper"></div>
+        
+        <h1>Login</h1>
+        <form id="login-form" action="/login" method="post">
+            <label for="username" class="signin">Username:</label>
+            <input type="text" id="username" class="signin" name="username" minlength="5" required>
+            <p></p>
+            <label for="password" class="signin">Password: </label>
+            <input type="password" id="password" class="signin" name="password" required>
+            <p></p>
+            <button id="login-form-submit" type="submit">Login</button>
+        </form>
+        <a href="signUp.html">Sign Up</a>
+    </body>
+
+</main>
+
+</html>
