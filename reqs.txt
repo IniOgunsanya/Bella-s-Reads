@@ -1,0 +1,129 @@
+1. Project Overview
+    Project Name: Book Review Website
+
+    Purpose:
+        To create a functional website that allows users to browse book 
+        reviews organized by series, learn about the site owner, purchase books, 
+        and create user accounts.
+
+    Target Audience:
+        Readers looking for book recommendations
+        Returning users who want a personalized experience
+        Site owner (admin) managing reviews and content
+
+2. Website Pages & Requirements
+    2.1 Home Page (/)
+        Purpose:
+        Serve as the main landing page and navigation hub.
+
+        Functional Requirements:
+            Display website title and tagline
+        Navigation bar with links to:
+            Home
+            About Me
+            Reviews
+            Purchase
+            Login / Sign Up
+        Featured content section:
+            Recently added reviews
+            Highlighted series
+        Call-to-action buttons:
+            Browse Reviews
+            Sign Up
+
+        Optional Features:
+            Search bar
+            Hero banner with book-themed imagery or quotes
+
+    2.2 About Me Page (/about)
+        Purpose:
+        Introduce the website owner and establish credibility.
+
+        Functional Requirements:
+        Author bio section
+        Profile photo (optional)
+        Reading interests and favorite genres
+        Explanation of why the website exists
+
+        Optional Features:
+        Reading statistics (books read this year)
+        Social media links
+
+    2.3 Reviews Page (Organized by Series) (/reviews)
+        Purpose:
+            Display all book reviews in an organized and user-friendly manner.
+
+        Functional Requirements:
+            Reviews grouped by series
+
+        Each series displays:
+            Series title
+            Author
+            Series description
+
+        Each book review includes:
+            Book title
+            Book cover image
+            Rating (stars or numeric)
+            Spoiler-free summary
+            Optional spoiler section (collapsible)
+            Date reviewed
+
+        2.4 Purchase Page (/purchase)
+            Purpose:
+                Provide readers with links to buy reviewed books.
+
+            Functional Requirements:
+                List of books with:
+                    Title
+                    Cover image
+                    Series name
+                    Purchase links (Amazon, Bookshop, etc.)
+                    External links open in a new tab
+
+                Optional Features:
+                    Affiliate disclosure
+                    Highlight box sets or bundles
+
+        2.5 Login / Signup Page (/auth)
+            Purpose:
+            Allow users to create accounts and log in.
+
+            Functional Requirements:
+                Signup form:
+                    Username
+                    Email
+                    Password
+
+                Login form:
+                    Email or username
+                    Password
+                    Form validation and error handling
+                    Secure password storage (hashed)
+
+                Optional Features:
+                    Remember me
+                    Password reset
+                    User roles (Admin / User)
+
+3. Non-Functional Requirements
+    Performance:
+        Pages load within 2 seconds
+        Images optimized and lazy-loaded
+
+    Accessibility:
+        High color contrast
+        Alt text for images
+        Keyboard navigation support
+
+    Security:
+        Password hashing (bcrypt or equivalent)
+        Input validation
+        Protected admin routes
+
+4. Design/Colors
+    Background: #f8f5ee
+    Text: #4b453f
+    Header Text: #c88a58
+    Bars/Headers: #a28372
+    Links: #3d3832
